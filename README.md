@@ -201,26 +201,3 @@ After completing this project, you will understand how to:
 
 ---
 
-# 🚀 Future Improvements
-
-* Export analysis results to Excel or CSV.
-* Save charts automatically.
-* Add interactive dashboards.
-* Perform predictive air quality analysis using machine learning.
-* Integrate real-time air quality APIs.
-
----
-
-# 👨‍💻 Author
-
-**Kish**
-
-Diploma in Computer Engineering
-
-Python • Data Analysis • Data Visualization
-
----
-
-# 📄 License
-
-This project is developed for **educational and learning purposes**.
